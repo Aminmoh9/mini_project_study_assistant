@@ -133,41 +133,11 @@ study-assistant/
 
 ---
 
-## Development 👨‍💻
-
-### Running Tests
-```bash
-pytest tests/
-```
-
-### Adding New Features
-- Extend `StudyAssistant` class in `src/study_assistant.py`
-- Add corresponding tests in `tests/`
-- Update documentation in README
-
-### Code Best Practices
-- Type hints throughout
-- Comprehensive error handling
-- Environment variable configuration
-- Modular architecture
-
----
-
-## Contributing 🤝
-
-We welcome contributions! Please see our Contributing Guidelines for details.
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests
-5. Submit a pull request
-
----
 
 ## License 📄
 
-This project is licensed under the MIT License 
+This project is licensed under the MIT License
+
 ---
 
 ## Acknowledgments 🙏
@@ -179,7 +149,7 @@ This project is licensed under the MIT License
 ---
 
 
-<p align="center">Built with ❤️ for better learning experiences</p>
+Built with ❤️ for better learning experiences
 
 ---
 
